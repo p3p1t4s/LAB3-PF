@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EPISTEMIC COLLAPSE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-level="0">
+
+<!-- =====================================================
+     1. HOMEPAGE  (never shows the four characters)
+===================================================== -->
+<section id="screen-home" class="screen active">
+  <header class="home-top">
+    <div class="brand mono">EPISTEMIC COLLAPSE <span>/ PROJETO DE INVESTIGAÇÃO Nº 07-EC</span></div>
+    <div class="status-line mono">
+      SISTEMA: OPERACIONAL ·
+      <span id="home-participant">PARTICIPANTE: —</span> ·
+      <span id="home-status">SESSION STATUS: AGUARDA INÍCIO</span>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <div class="hero">
+      <svg class="red-string" viewBox="0 0 700 220" aria-hidden="true">
+        <path d="M12 30 C 180 150, 330 -20, 520 120 S 660 170, 690 90" fill="none" stroke="#A33B32" stroke-width="1.6"/>
+        <circle cx="12" cy="30" r="5" fill="#A33B32"/><circle cx="690" cy="90" r="5" fill="#A33B32"/>
+      </svg>
+      <p class="kicker mono">ESTUDO ACADÉMICO · ACESSO CONTROLADO</p>
+      <h1 class="title">EPISTEMIC<br>COLLAPSE</h1>
+      <h2 class="headline">EM QUE PODES REALMENTE CONFIAR?</h2>
+      <p class="lead">Uma experiência sobre informação, confiança e perceção. Nem tudo aquilo que te é apresentado corresponde necessariamente à realidade.</p>
+
+      <form id="start-form" autocomplete="off">
+        <label for="player-name" class="mono">NOME DO PARTICIPANTE</label>
+        <input id="player-name" type="text" maxlength="24" placeholder="Escreve o teu nome" spellcheck="false">
+        <button type="submit" class="btn primary" id="btn-start">START EXPERIMENT</button>
+        <p id="name-error" class="err mono" role="alert"></p>
+      </form>
+      <p class="small mono">DURAÇÃO APROXIMADA: 8–10 MIN · AUSCULTADORES RECOMENDADOS · APENAS DESKTOP</p>
+    </div>
+
+    <aside class="home-side">
+      <div class="card paper-card">
+        <span class="pin"></span>
+        <h3 class="mono">CLASSIFICAÇÃO · PRÉ-VISUALIZAÇÃO RESTRITA</h3>
+        <ol id="home-board" class="mini-board"></ol>
+        <p class="small mono">Acesso completo após concluir a experiência. Registos locais deste dispositivo.</p>
+      </div>
+      <div class="stamp rot">CONFIDENCIAL</div>
+    </aside>
+  </main>
+
+  <section class="home-info">
+    <article class="card">
+      <h3 class="mono">SOBRE A EXPERIÊNCIA</h3>
+      <p>Vais atravessar cinco níveis. Em cada um, vais observar, recordar, julgar e investigar. Algumas fontes ajudam-te. Outras podem não ajudar. Nem sempre vais conseguir distinguir umas das outras.</p>
+    </article>
+    <article class="card">
+      <h3 class="mono">DESCRIÇÃO DO ESTUDO ACADÉMICO</h3>
+      <p>Este projeto explora a interpretação de informação, a confiança, a perceção e a tomada de decisão em condições de incerteza. <b>Não é um teste de diagnóstico psicológico validado</b> e os seus resultados não têm valor clínico.</p>
+    </article>
+  </section>
+  <footer class="home-foot mono">© PROJETO EC · DADOS GUARDADOS APENAS NESTE NAVEGADOR (LOCALSTORAGE)</footer>
+</section>
+
+<!-- =====================================================
+     2. GAMEPLAY
+===================================================== -->
+<section id="screen-game" class="screen">
+  <header class="hud">
+    <div class="hud-level"><span class="mono" id="hud-level-num">NÍVEL 01</span><b id="hud-level-name">CERTEZA</b></div>
+    <div class="hud-progress mono" id="hud-progress">DESAFIO 1/10</div>
+    <div class="hud-score mono">DISPLAY SCORE <b id="hud-score">0000</b></div>
+    <div class="hud-timer"><div class="timer-bar"><div id="timer-fill"></div></div><span id="timer-text" class="mono">--</span></div>
+    <button type="button" class="btn ghost" id="btn-record">O REGISTO OFICIAL <i id="record-badge" hidden>●</i></button>
+  </header>
+
+  <div class="game-grid">
+    <!-- SOURCES -->
+    <aside class="sources">
+      <h3 class="mono">FONTES</h3>
+      <ul id="source-list"></ul>
+      <div id="feed"></div>
+    </aside>
+
+    <!-- CENTRE -->
+    <section class="center">
+      <div id="challenge" class="challenge">
+        <div class="ch-meta mono"><span id="ch-cat">PERCEÇÃO</span><span id="ch-stamp" class="vstamp">VERIFIED</span></div>
+        <h2 id="ch-prompt"></h2>
+        <div id="ch-stim" class="stim"></div>
+        <div id="ch-options" class="options"></div>
+        <div id="ch-feedback" class="feedback mono"></div>
+      </div>
+
+      <!-- Individual conversation window (Level 02 and Level 04 only) -->
+      <div id="convo" class="convo" hidden>
+        <div class="convo-head mono">
+          <span>JANELA DE CONVERSA · INDIVIDUAL</span>
+          <span id="convo-time"></span>
+        </div>
+        <div id="convo-tabs" class="convo-tabs"></div>
+        <div id="convo-log" class="convo-log"></div>
+        <form id="convo-form" class="convo-form" autocomplete="off">
+          <input id="convo-input" type="text" maxlength="200" placeholder="Escreve uma mensagem…">
+          <button type="submit" class="btn primary small">ENVIAR</button>
+          <button type="button" class="btn ghost small" id="convo-close">ENCERRAR</button>
+        </form>
+        <p id="convo-note" class="small mono"></p>
+      </div>
+
+      <!-- Institutional notification area (discreet) -->
+      <div id="notify" class="notify">
+        <span class="notify-label mono">NOTIFICAÇÃO INSTITUCIONAL</span>
+        <div id="notify-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- THE OFFICIAL RECORD (collapsible) -->
+  <aside id="record-panel" class="record" aria-hidden="true">
+    <div class="record-head">
+      <h3 class="mono">THE OFFICIAL RECORD</h3>
+      <button type="button" class="btn ghost small" id="record-close">FECHAR</button>
+    </div>
+    <p class="small mono" id="record-note"></p>
+    <div id="record-list"></div>
+  </aside>
+</section>
+
+<!-- =====================================================
+     3. FINAL DILEMMA
+===================================================== -->
+<section id="screen-dilemma" class="screen">
+  <div class="dilemma-wrap">
+    <h2 class="mono dil-title">CONFRONTAÇÃO COLETIVA</h2>
+    <p class="small mono">Não podes intervir.</p>
+    <div id="dilemma-feed"></div>
+    <div id="dilemma-choice" hidden>
+      <h1 class="choice-title">EM QUEM ESCOLHES ACREDITAR?</h1>
+      <div id="choice-grid" class="choice-grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     4. FINAL REPORT
+===================================================== -->
+<section id="screen-report" class="screen">
+  <article id="report" class="report"></article>
+  <div class="report-actions"><button type="button" class="btn primary" id="btn-to-board">VER CLASSIFICAÇÃO COMPLETA</button></div>
+</section>
+
+<!-- =====================================================
+     5. LEADERBOARD
+===================================================== -->
+<section id="screen-board" class="screen">
+  <div class="board-wrap">
+    <h2 class="mono">CLASSIFICAÇÃO COMPLETA</h2>
+    <div class="board-chips mono">
+      <span class="chip">SYNCHRONIZED</span><span class="chip">VERIFIED</span><span class="chip">DATABASE INTEGRITY: 100%</span>
+    </div>
+    <table class="board-table">
+      <thead><tr><th>POSIÇÃO</th><th>PARTICIPANTE</th><th>LEADERBOARD SCORE</th><th>DATA</th></tr></thead>
+      <tbody id="board-body"></tbody>
+    </table>
+    <p class="small mono">Registos locais: apenas sessões guardadas neste navegador e dispositivo. Não é um ranking online global.</p>
+    <button type="button" class="btn primary" id="btn-home">REGRESSAR AO INÍCIO</button>
+  </div>
+</section>
+
+<!-- =====================================================
+     OVERLAYS
+===================================================== -->
+<div id="overlay-level" class="overlay" hidden><div><p class="mono" id="ol-num"></p><h1 id="ol-name"></h1><p id="ol-sub"></p></div></div>
+<div id="overlay-term" class="overlay term" hidden><div><h1 id="term-1"></h1><p class="mono" id="term-2"></p></div></div>
+<div id="modal-trust" class="overlay modal" hidden><div class="modal-box" id="modal-box"></div></div>
+
+<!-- Audio widget -->
+<div id="audio-widget" class="audio-widget">
+  <div id="audio-panel" hidden>
+    <p class="small mono">Auscultadores recomendados (não obrigatórios).</p>
+    <label class="mono">VOZES <input type="range" id="vol-voice" min="0" max="100" value="90"></label>
+    <label class="mono">MÚSICA <input type="range" id="vol-music" min="0" max="100" value="50"></label>
+    <label class="mono">EFEITOS <input type="range" id="vol-sfx" min="0" max="100" value="70"></label>
+    <label class="chk mono"><input type="checkbox" id="chk-mute"> SILENCIAR TUDO</label>
+    <label class="chk mono"><input type="checkbox" id="chk-subs" checked> LEGENDAS</label>
+  </div>
+  <button type="button" id="audio-toggle" class="btn ghost small">♪ ÁUDIO</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
