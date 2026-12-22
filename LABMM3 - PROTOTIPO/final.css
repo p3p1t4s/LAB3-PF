@@ -1,0 +1,100 @@
+/* ==========================================================================
+   1. RESET E BASE
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-escuro: #14100d;
+    --bg-vinheta: #090705;
+    --papel-claro: #e3dac2;
+    --papel-escuro: #c9bd9f;
+    --tinta-escura: #1c1814;
+    --btn-escuro: #312922;
+    --btn-texto: #e7dfd0;
+
+    --font-mono: 'Courier Prime', monospace;
+    --font-serif: 'Playfair Display', serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--bg-escuro);
+    background-image: radial-gradient(circle at 50% 48%, #211a14 0%, var(--bg-escuro) 58%, var(--bg-vinheta) 100%);
+    font-family: var(--font-mono);
+}
+
+
+/* ==========================================================================
+   2. CARTÃO CENTRAL
+   ========================================================================== */
+.ecra_fim {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.cartao_fim {
+    position: relative;
+    width: 100%;
+    max-width: 590px;
+    padding: 36px 38px 34px 38px;
+    background: radial-gradient(circle at 30% 20%, var(--papel-claro) 0%, var(--papel-escuro) 100%);
+    color: var(--tinta-escura);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.78);
+}
+
+.fita_fim {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-1.5deg);
+    width: 74px;
+    height: 22px;
+    background-color: rgba(178, 148, 96, 0.62);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+.tag_fim {
+    margin-bottom: 10px;
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    color: #6b5f4e;
+    text-transform: uppercase;
+}
+
+.titulo_fim {
+    text-align: center;
+    margin-bottom: 24px;
+    font-family: var(--font-serif);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--tinta-escura);
+}
+
+.btn_voltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 26px;
+    background-color: var(--btn-escuro);
+    color: var(--btn-texto);
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.btn_voltar:hover {
+    background-color: #1f1914;
+    transform: translateY(-1px);
+}
