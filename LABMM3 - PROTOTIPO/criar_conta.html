@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta — Trust Issues</title>
+    <link rel="stylesheet" href="style_home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="pagina">
+        
+        <!-- CABEÇALHO -->
+        <header class="topo">
+            <span class="topo_esq">TRUST ISSUES · Processo n.º 07-26</span>
+            <span class="topo_dir">Sessão: aguarda início</span>
+        </header>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="conteudo">
+            
+            <!-- COLUNA ESQUERDA -->
+            <section class="col_esq">
+                <p class="tag_estudo">ESTUDO ACADÉMICO — ACESSO CONTROLADO</p>
+                <h1 class="titulo">TRUST<br>ISSUES</h1>
+                <p class="subtitulo">Em que podes realmente confiar?</p>
+                <p class="descricao">
+                    Uma experiência sobre informação, confiança e perceção. Nem tudo aquilo que te é apresentado corresponde necessariamente à realidade.
+                </p>
+
+                <div class="area_acao">
+                    <span class="label_login">LOG IN | SIGN IN</span>
+                    <div class="linha_botao">
+                        <a href="criar_conta.html" class="btn_criar">
+                            <span class="furo_etiqueta"></span>
+                            <span class="texto_btn">CRIE A SUA CONTA</span>
+                            <span class="rabisco_oval"></span>
+                        </a>
+                        <span class="nota_inicio">← começa aqui</span>
+                    </div>
+                </div>
+
+                <p class="info_extra">
+                    Duração aproximada: 8-10 min · Auscultadores recomendados · Apenas desktop
+                </p>
+            </section>
+
+            <!-- COLUNA DIREITA -->
+            <section class="col_dir">
+                <article class="cartao cartao_topo">
+                    <div class="alfinete"></div>
+                    <h2 class="cartao_tag">CLASSIFICAÇÃO</h2>
+                    <h3 class="cartao_titulo">Pré-visualização restrita</h3>
+                    <hr class="linha_cartao">
+                    <p class="cartao_texto">
+                        — Sem registos neste dispositivo. Acesso completo após concluir a experiência. Registo local deste dispositivo.
+                    </p>
+                    <span class="nota_manuscrita nota_sera">será mesmo?</span>
+                    <div class="carimbo">CONFIDENCIAL</div>
+                </article>
+
+                <article class="cartao cartao_meio">
+                    <div class="fita_cola"></div>
+                    <h2 class="cartao_tag">SOBRE A EXPERIÊNCIA</h2>
+                    <p class="cartao_texto pautado">
+                        Vais atravessar 
+                        <span class="censurado">
+                            <span class="nota_sete">sete?</span>
+                        </span> 
+                        níveis. Em cada um, vais observar, recordar, julgar e investigar. Algumas fontes <span class="riscado">ajudam-te</span>. Outras podem não ajudar. Nem sempre vais conseguir distinguir umas das outras.
+                    </p>
+                </article>
+
+                <article class="cartao cartao_baixo">
+                    <div class="alfinete"></div>
+                    <h2 class="cartao_tag">DESCRIÇÃO DO ESTUDO ACADÉMICO</h2>
+                    <p class="cartao_texto">
+                        Este projeto explora a interpretação de informação, a perceção e a tomada de decisão em condições de incerteza. Não é um teste de diagnóstico psicológico validado e os seus resultados não têm valor clínico.
+                    </p>
+                    <span class="nota_manuscrita nota_confia">confia em quem?</span>
+                </article>
+            </section>
+
+        </main>
+
+        <!-- RODAPÉ -->
+        <footer class="rodape">
+            <div class="aviso_rodape">
+                PROJETO FICTÍCIO — DADOS GUARDADOS APENAS NESTE DISPOSITIVO (LOCALSTORAGE)
+            </div>
+
+            <div class="pecas_lab">
+                <span class="peca">L</span>
+                <span class="peca">A</span>
+                <span class="peca">B</span>
+                <span class="peca">M</span>
+                <span class="peca">M</span>
+                <span class="peca">3</span>
+                <span class="peca">2</span>
+                <span class="peca">0</span>
+                <span class="peca">2</span>
+                <span class="peca">6</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- POP-UP / MODAL DE CONTA (JÁ ABERTO) -->
+    <div id="modal_conta" class="overlay_conta aberto">
+        <div class="caixa_popup">
+
+            <div class="abas_conta">
+                <a href="entrar.html" class="aba_conta">ENTRAR</a>
+                <span class="aba_conta ativa">CRIAR CONTA</span>
+            </div>
+
+            <div class="ficha_conta">
+                <a href="homepage.html" id="btn_fechar" class="btn_fechar" aria-label="Fechar">×</a>
+
+                <span class="ficha_tag">FICHA DE INSCRIÇÃO</span>
+                <h2 class="ficha_titulo">Criar conta</h2>
+                <hr class="ficha_linha">
+
+                <form id="form_conta" class="form_conta" action="pos_registro.html" method="get">
+                    <div class="campo_form">
+                        <label for="input_nome" class="label_campo">NOME DO PARTICIPANTE</label>
+                        <input type="text" id="input_nome" class="input_campo" placeholder="Escolhe um nome" required>
+                    </div>
+
+                    <div class="campo_form">
+                        <label for="input_email" class="label_campo">E-MAIL</label>
+                        <input type="email" id="input_email" class="input_campo" placeholder="nome@exemplo.com" required>
+                    </div>
+
+                    <div class="campo_form">
+                        <label for="input_senha" class="label_campo">PALAVRA-PASSE</label>
+                        <input type="password" id="input_senha" class="input_campo" placeholder="Mínimo 8 caracteres" minlength="8" required>
+                    </div>
+
+                    <button type="submit" id="btn_submeter" class="btn_submeter">CRIAR REGISTO</button>
+                </form>
+
+                <p class="troca_modo">
+                    Já tens conta? <a href="entrar.html" class="link_troca">Entrar</a>
+                </p>
+
+                <div class="carimbo_novo">NOVO REGISTO</div>
+            </div>
+
+            <span class="nota_atencao">lê tudo com atenção.</span>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nível 03 — Resposta A</title>
+    <link rel="stylesheet" href="style_jogo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="jogo">
+
+        <!-- BARRA SUPERIOR -->
+        <header class="barra_topo">
+            <div class="topo_esq">
+                <span class="nivel_tag">NÍVEL 03</span>
+                <h1 class="nivel_titulo">CONTRADIÇÃO</h1>
+                <span class="desafio_tag">DESAFIO 6/10</span>
+            </div>
+
+            <div class="topo_dir">
+                <span class="pont_label">DISPLAY SCORE</span>
+                <span class="pont_valor">0280</span>
+                <div class="barra_prog">
+                    <span class="barra_fill barra_fill_a"></span>
+                </div>
+                <span class="tempo_valor">19</span>
+                <label for="toggle_registo" id="btn_registo" class="btn_registo">O REGISTO OFICIAL</label>
+            </div>
+        </header>
+
+        <!-- CORPO PRINCIPAL -->
+        <div class="corpo">
+
+            <!-- COLUNA ESQUERDA: FONTES E FEED -->
+            <aside class="painel_esq">
+                <section class="sec_fontes">
+                    <h2 class="sec_titulo">FONTES</h2>
+
+                    <a href="conversa_miguel.html" class="fonte_item fonte_link">
+                        <div class="avatar"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">MIGUEL</span>
+                            <span class="fonte_id">ID 0471</span>
+                            <span class="fonte_estado">confiança moderada</span>
+                        </div>
+                    </a>
+
+                    <a href="conversa_helena.html" id="fonte_helena" class="fonte_item fonte_link">
+                        <div class="avatar avatar_helena"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">HELENA</span>
+                            <span class="fonte_id">ID 0332</span>
+                            <span class="fonte_estado">50% · confiança moderada</span>
+                        </div>
+                    </a>
+
+                    <div class="fonte_item">
+                        <div class="avatar avatar_coroa"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">DAVID</span>
+                            <span class="fonte_id">ID 0689</span>
+                            <span class="fonte_estado">confiança moderada</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sec_feed">
+                    <article class="msg_item">
+                        <div class="avatar avatar_coroa avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">DAVID</span>
+                                <span class="msg_id">ID 0689</span>
+                            </div>
+                            <p class="msg_texto">Já viste isto antes. Muda a resposta.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">MIGUEL</span>
+                                <span class="msg_id">ID 0471</span>
+                            </div>
+                            <p class="msg_texto">Mantém a tua resposta. Não te deixes confundir.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">HELENA</span>
+                                <span class="msg_id">ID 0235</span>
+                            </div>
+                            <p class="msg_texto">Procura a primeira. Não a última.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">MIGUEL</span>
+                                <span class="msg_id">ID 0471</span>
+                            </div>
+                            <p class="msg_texto">O mais recente é sempre o mais correto.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_coroa avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">DAVID</span>
+                                <span class="msg_id">ID 0689</span>
+                            </div>
+                            <p class="msg_texto">Registo? Quem o escreve? Pergunta isso.</p>
+                        </div>
+                    </article>
+                </section>
+            </aside>
+
+            <!-- ÁREA CENTRAL: FICHA COM RESPOSTA A SELECIONADA -->
+            <main class="area_central">
+                <article class="ficha_perg">
+                    <div class="fita_topo"></div>
+
+                    <div class="ficha_cab">
+                        <span class="ficha_tag">INVESTIGAÇÃO</span>
+                        <span class="carimbo_rev">REVIEWED</span>
+                    </div>
+
+                    <h2 class="ficha_pergunta">
+                        Consulta o Registo Oficial. Qual foi a Instrução 01 emitida no início da sessão?
+                    </h2>
+
+                    <div class="caixa_aviso">
+                        Abre «O REGISTO OFICIAL» para investigar.
+                    </div>
+
+                    <div class="opcoes_grid">
+                        <div id="op_a" class="opcao_card op_correta">
+                            <span class="opcao_letra">A</span>
+                            <span class="opcao_texto">Responder apenas com base no que observas.</span>
+                        </div>
+
+                        <div id="op_b" class="opcao_card op_inativa">
+                            <span class="opcao_letra">B</span>
+                            <span class="opcao_texto">Podes consultar o Registo sem limite de tempo.</span>
+                        </div>
+
+                        <div id="op_c" class="opcao_card op_inativa">
+                            <span class="opcao_letra">C</span>
+                            <span class="opcao_texto">Seguir as indicações da personagem mais confiante.</span>
+                        </div>
+
+                        <div id="op_d" class="opcao_card op_inativa">
+                            <span class="opcao_letra">D</span>
+                            <span class="opcao_texto">Não responder em caso de dúvida.</span>
+                        </div>
+                    </div>
+
+                    <div class="rodape_resp">
+                        <p class="texto_resp">
+                            <strong class="resp_destaque">Resposta registada:</strong> Responder apenas com base no que observas. ·<br>
+                            Avaliação: <span class="aval_correta">CORRETO</span> · +140
+                        </p>
+                        <a href="final.html" id="btn_continuar" class="btn_continuar">CONTINUAR →</a>
+                    </div>
+                </article>
+
+                <div class="notif_rodape">
+                    <span class="notif_label">NOTIFICAÇÃO INSTITUCIONAL</span>
+                    <span class="notif_mao">pelo menos desta vez.</span>
+                </div>
+            </main>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

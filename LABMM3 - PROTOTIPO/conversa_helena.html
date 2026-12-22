@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nível 04 — Conversa com Helena</title>
+    <link rel="stylesheet" href="style_conversas.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="jogo">
+
+        <!-- BARRA SUPERIOR -->
+        <header class="barra_topo">
+            <div class="topo_esq">
+                <div class="nivel_bloco">
+                    <span class="nivel_tag">NÍVEL 04</span>
+                    <h1 class="nivel_titulo">INSTABILIDADE</h1>
+                </div>
+                <span class="desafio_tag">DESAFIO 8/10</span>
+            </div>
+
+            <div class="topo_dir">
+                <span class="pont_label">DISPLAY SCORE</span>
+                <span class="pont_valor">0140</span>
+                <div class="barra_prog">
+                    <span class="barra_fill"></span>
+                </div>
+                <span class="tempo_valor">57</span>
+                <a href="registo_oficial.html" id="btn_registo" class="btn_registo">
+                    <span>O REGISTO OFICIAL</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- CORPO PRINCIPAL -->
+        <div class="corpo">
+
+            <!-- COLUNA ESQUERDA: FONTES E FEED -->
+            <aside class="painel_esq">
+                <section class="sec_fontes">
+                    <h2 class="sec_titulo">FONTES</h2>
+
+                    <a href="conversa_miguel.html" id="fonte_miguel" class="fonte_item fonte_link">
+                        <div class="avatar"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">MIGUEL</span>
+                            <span class="fonte_id">ID 0741</span>
+                            <span class="fonte_estado">50% · confiança moderada</span>
+                        </div>
+                    </a>
+
+                    <a href="conversa_helena.html" id="fonte_helena" class="fonte_item fonte_link fonte_ativa">
+                        <div class="avatar avatar_helena"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">HELENA</span>
+                            <span class="fonte_id">ID 0332</span>
+                            <span class="fonte_estado">50% · confiança moderada</span>
+                        </div>
+                    </a>
+
+                    <a href="conversa_david.html" id="fonte_david" class="fonte_item fonte_link">
+                        <div class="avatar avatar_coroa"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">DAVID</span>
+                            <span class="fonte_id">ID 0689</span>
+                            <span class="fonte_estado">50% · confiança moderada</span>
+                        </div>
+                    </a>
+
+                    <a href="conversa_ines.html" id="fonte_ines" class="fonte_item fonte_link">
+                        <div class="avatar avatar_ines"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">INÊS</span>
+                            <span class="fonte_id">ID 0152</span>
+                            <span class="fonte_estado">50% · confiança moderada</span>
+                        </div>
+                    </a>
+                </section>
+
+                <section class="sec_feed">
+                    <article class="msg_item">
+                        <div class="avatar avatar_helena avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">HELENA</span>
+                                <span class="msg_id">ID 0233</span>
+                            </div>
+                            <p class="msg_texto">Eu não acrescentaria palavras que não vi.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">MIGUEL</span>
+                                <span class="msg_id">ID 0417</span>
+                            </div>
+                            <p class="msg_texto">Eu falei primeiro. Isso devia contar.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_coroa avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">DAVID</span>
+                                <span class="msg_id">ID 0689</span>
+                            </div>
+                            <p class="msg_texto">David. Alguém aqui tem de fazer perguntas.</p>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_ines avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">INÊS</span>
+                                <span class="msg_id">ID 0152</span>
+                            </div>
+                            <p class="msg_texto">Não precisas de saber quem sou. Ainda.</p>
+                        </div>
+                    </article>
+                </section>
+            </aside>
+
+            <!-- ÁREA CENTRAL: JANELA DE CONVERSA -->
+            <main class="area_central">
+
+                <div class="janela_wrap">
+                    <p class="janela_tag">JANELA DE CONVERSA · INDIVIDUAL</p>
+
+                    <!-- ABAS DAS FONTES -->
+                    <nav class="abas_chat">
+                        <a href="conversa_miguel.html" id="aba_miguel" class="aba_chat">
+                            <span class="avatar avatar_tab"><span class="olhos"></span></span>
+                            <span class="aba_nome">MIGUEL · 0741</span>
+                        </a>
+                        <a href="conversa_helena.html" id="aba_helena" class="aba_chat aba_ativa">
+                            <span class="avatar avatar_helena avatar_tab"><span class="olhos"></span></span>
+                            <span class="aba_nome">HELENA · 0332</span>
+                        </a>
+                        <a href="conversa_david.html" id="aba_david" class="aba_chat">
+                            <span class="avatar avatar_coroa avatar_tab"><span class="olhos"></span></span>
+                            <span class="aba_nome">DAVID · 0869</span>
+                        </a>
+                        <a href="conversa_ines.html" id="aba_ines" class="aba_chat">
+                            <span class="avatar avatar_ines avatar_tab"><span class="olhos"></span></span>
+                            <span class="aba_nome">INÊS · 0152</span>
+                        </a>
+                    </nav>
+
+                    <!-- FICHA DA CONVERSA -->
+                    <section class="ficha_chat">
+                        <div class="fita_chat"></div>
+
+                        <div class="lista_msgs">
+
+                            <!-- Mensagem 1: Helena -->
+                            <div class="chat_linha linha_esq">
+                                <div class="avatar avatar_helena avatar_chat"><span class="olhos"></span></div>
+                                <div class="chat_conteudo">
+                                    <span class="chat_meta">HELENA <span class="chat_id">ID 0332</span></span>
+                                    <p class="chat_texto">Já vieste ter comigo. Diz.</p>
+                                </div>
+                            </div>
+
+                            <!-- Mensagem 2: Tu -->
+                            <div class="chat_linha linha_dir">
+                                <div class="chat_tu">
+                                    <span class="chat_meta_tu">TU</span>
+                                    <p class="balao_tu">O Miguel diz que foste tu que mudaste a resposta.</p>
+                                </div>
+                            </div>
+
+                            <!-- Mensagem 3: Helena -->
+                            <div class="chat_linha linha_esq">
+                                <div class="avatar avatar_helena avatar_chat"><span class="olhos"></span></div>
+                                <div class="chat_conteudo">
+                                    <span class="chat_meta">HELENA <span class="chat_id">ID 0332</span></span>
+                                    <p class="chat_texto">Eu só digo o que vi. O resto não é meu.</p>
+                                </div>
+                            </div>
+
+                            <!-- Mensagem 4: Tu -->
+                            <div class="chat_linha linha_dir">
+                                <div class="chat_tu">
+                                    <span class="chat_meta_tu">TU</span>
+                                    <p class="balao_tu">E o que viste?</p>
+                                </div>
+                            </div>
+
+                            <!-- Mensagem 5: Helena -->
+                            <div class="chat_linha linha_esq">
+                                <div class="avatar avatar_helena avatar_chat"><span class="olhos"></span></div>
+                                <div class="chat_conteudo">
+                                    <span class="chat_meta">HELENA <span class="chat_id">ID 0332</span></span>
+                                    <p class="chat_texto">Isso não foi o que ele te disse, pois não?</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- BARRA DE ENVIO -->
+                        <form id="form_chat" class="barra_envio" action="conversa_helena.html" method="get">
+                            <input type="text" id="input_msg" class="input_msg" placeholder="Escreve uma mensagem..." required>
+                            <button type="submit" id="btn_enviar" class="btn_enviar">ENVIAR</button>
+                            <a href="jogo.html" id="btn_voltar" class="btn_voltar">VOLTAR AO DESAFIO</a>
+                        </form>
+
+                        <!-- RODAPÉ DA FICHA -->
+                        <div class="rodape_chat">
+                            <span class="aviso_tempo">O tempo do desafio continua a contar. Podes abrir o Registo Oficial.</span>
+                            <span class="nota_cuidado">cuidado com o que dizes.</span>
+                        </div>
+                    </section>
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

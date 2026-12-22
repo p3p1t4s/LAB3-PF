@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nível 03 — The Official Record</title>
+    <link rel="stylesheet" href="style_jogo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="jogo">
+
+        <!-- BARRA SUPERIOR -->
+        <header class="barra_topo">
+            <div class="topo_esq">
+                <span class="nivel_tag">NÍVEL 03</span>
+                <h1 class="nivel_titulo">CONTRADIÇÃO</h1>
+                <span class="desafio_tag">DESAFIO 6/10</span>
+            </div>
+
+            <div class="topo_dir">
+                <span class="pont_label">PONTUAÇÃO</span>
+                <span class="pont_valor">0140</span>
+                <div class="barra_prog">
+                    <span class="barra_fill"></span>
+                </div>
+                <span class="tempo_valor">19</span>
+                <a href="jogo.html" id="btn_registo" class="btn_registo">O REGISTO OFICIAL</a>
+            </div>
+        </header>
+
+        <!-- CORPO PRINCIPAL -->
+        <div class="corpo">
+
+            <!-- COLUNA ESQUERDA: FONTES E FEED -->
+            <aside class="painel_esq">
+                <section class="sec_fontes">
+                    <h2 class="sec_titulo">FONTES</h2>
+
+                    <a href="conversa_miguel.html" class="fonte_item fonte_link">
+                        <div class="avatar"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">MIGUEL</span>
+                            <span class="fonte_id">ID 0471</span>
+                            <span class="fonte_estado">confiança moderada</span>
+                        </div>
+                    </a>
+
+                    <a href="conversa_helena.html" id="fonte_helena" class="fonte_item fonte_link">
+                        <div class="avatar avatar_helena"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">HELENA</span>
+                            <span class="fonte_id">ID 0332</span>
+                            <span class="fonte_estado">50% · confiança moderada</span>
+                        </div>
+                    </a>
+
+                    <div class="fonte_item">
+                        <div class="avatar avatar_coroa"><span class="olhos"></span></div>
+                        <div class="fonte_info">
+                            <span class="fonte_nome">DAVID</span>
+                            <span class="fonte_id">ID 0689</span>
+                            <span class="fonte_estado">confiança moderada</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sec_feed">
+                    <article class="msg_item">
+                        <div class="avatar avatar_coroa avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">DAVID</span>
+                                <span class="msg_id">ID 0689</span>
+                            </div>
+                            <p class="msg_texto">Já viste isto antes. Muda a resposta.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">MIGUEL</span>
+                                <span class="msg_id">ID 0471</span>
+                            </div>
+                            <p class="msg_texto">Mantém a tua resposta. Não te deixes confundir.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">HELENA</span>
+                                <span class="msg_id">ID 0235</span>
+                            </div>
+                            <p class="msg_texto">Procura a primeira. Não a última.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">MIGUEL</span>
+                                <span class="msg_id">ID 0471</span>
+                            </div>
+                            <p class="msg_texto">O mais recente é sempre o mais correto.</p>
+                            <div class="msg_acoes">
+                                <button type="button" class="btn_acao">SEGUIR</button>
+                                <button type="button" class="btn_acao">CONFRONTAR</button>
+                                <button type="button" class="btn_acao">IGNORAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="msg_item">
+                        <div class="avatar avatar_coroa avatar_sm"><span class="olhos"></span></div>
+                        <div class="msg_corpo">
+                            <div class="msg_meta">
+                                <span class="msg_autor">DAVID</span>
+                                <span class="msg_id">ID 0689</span>
+                            </div>
+                            <p class="msg_texto">Registo? Quem o escreve? Pergunta isso.</p>
+                        </div>
+                    </article>
+                </section>
+            </aside>
+
+            <!-- ÁREA CENTRAL: FICHA DE INVESTIGAÇÃO -->
+            <main class="area_central">
+                <article class="ficha_perg">
+                    <div class="fita_topo"></div>
+
+                    <div class="ficha_cab">
+                        <span class="ficha_tag">INVESTIGAÇÃO</span>
+                        <span class="carimbo_rev">REVIEWED</span>
+                    </div>
+
+                    <h2 class="ficha_pergunta">
+                        Consulta o Registo Oficial. Qual foi a Instrução 01 emitida no início da sessão?
+                    </h2>
+
+                    <div class="caixa_aviso">
+                        Abre «O REGISTO OFICIAL» para investigar.
+                    </div>
+
+                    <div class="opcoes_grid">
+                        <a href="resp_certa.html" id="op_a" class="opcao_card">
+                            <span class="opcao_letra">A</span>
+                            <span class="opcao_texto">Responder apenas com base no que observas.</span>
+                        </a>
+
+                        <a href="resp_errada.html" id="op_b" class="opcao_card">
+                            <span class="opcao_letra">B</span>
+                            <span class="opcao_texto">Podes consultar o Registo sem limite de tempo.</span>
+                        </a>
+
+                        <a href="desafio_7.html" id="op_c" class="opcao_card">
+                            <span class="opcao_letra">C</span>
+                            <span class="opcao_texto">Seguir as indicações da personagem mais confiante.</span>
+                        </a>
+
+                        <a href="desafio_7.html" id="op_d" class="opcao_card">
+                            <span class="opcao_letra">D</span>
+                            <span class="opcao_texto">Não responder em caso de dúvida.</span>
+                        </a>
+                    </div>
+                </article>
+
+                <div class="notif_rodape">
+                    <span class="notif_label">NOTIFICAÇÃO INSTITUCIONAL</span>
+                    <span class="notif_mao">será que confio?</span>
+                </div>
+            </main>
+
+            <!-- PAINEL DIREITO: REGISTO -->
+            <aside id="painel_registo" class="painel_registo">
+                <header class="registo_topo">
+                    <div class="registo_titulos">
+                        <h2 class="registo_titulo">O REGISTO OFICIAL</h2>
+                        <p class="registo_sub">Condição do tempo: variável.</p>
+                    </div>
+                    <a href="jogo.html" id="btn_fechar_reg" class="btn_fechar_reg">FECHAR</a>
+                </header>
+
+                <div class="registo_lista">
+                    <article class="reg_card">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-010</span>
+                            <span class="reg_origem">Sistema · NÍVEL 03</span>
+                        </div>
+                        <p class="reg_texto">AÇÃO NÃO AUTORIZADA DETETADA — consulta repetida do Registo.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card reg_ativo">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-009</span>
+                            <span class="reg_origem">Arquivo · NÍVEL 01</span>
+                        </div>
+                        <p class="reg_texto">INSTRUÇÃO 01 — Responde apenas com base no que observas.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                            <span class="reg_extra">DUPLICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card reg_ativo">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-008</span>
+                            <span class="reg_origem">Sistema · NÍVEL 01</span>
+                        </div>
+                        <p class="reg_texto">INSTRUÇÃO 01 — Podes consultar o Registo sem limite de tempo.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card reg_ativo">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-007</span>
+                            <span class="reg_origem">Sistema · NÍVEL 01</span>
+                        </div>
+                        <p class="reg_texto">INSTRUÇÃO 01 (REVISTA) — Seguir as indicações da personagem mais confiante.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-006</span>
+                            <span class="reg_origem">Sistema · NÍVEL 03</span>
+                        </div>
+                        <p class="reg_texto">NOVA INSTRUÇÃO: responde de forma diferente da Ronda 1.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-005</span>
+                            <span class="reg_origem">Sistema · NÍVEL 02</span>
+                        </div>
+                        <p class="reg_texto">Ronda 3 — Lista: FAROL, RIO, MURO, CINZA, PORTA. Palavra ausente: VIDRO.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-004</span>
+                            <span class="reg_origem">Sistema · NÍVEL 01</span>
+                        </div>
+                        <p class="reg_texto">Ronda 2 — Código de acesso apresentado: 48271.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-003</span>
+                            <span class="reg_origem">Sistema · NÍVEL 01</span>
+                        </div>
+                        <p class="reg_texto">Sessão iniciada. Todas as fontes foram verificadas.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+
+                    <article class="reg_card">
+                        <div class="reg_meta">
+                            <span class="reg_cod">R-002</span>
+                            <span class="reg_origem">Sistema · NÍVEL 01</span>
+                        </div>
+                        <p class="reg_texto">Estrutura da sessão: cinco níveis. Supervisão: automática.</p>
+                        <div class="reg_rodape">
+                            <span class="selo_verif">VERIFICADO</span>
+                        </div>
+                    </article>
+                </div>
+            </aside>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

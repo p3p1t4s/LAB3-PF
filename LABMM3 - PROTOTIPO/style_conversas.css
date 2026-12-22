@@ -1,0 +1,625 @@
+/* ==========================================================================
+   1. RESET E VARIÁVEIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-escuro: #14100d;
+    --bg-painel: #110d0a;
+    --bege-btn: #d8c08e;
+    --papel-claro: #e3dac2;
+    --papel-escuro: #cec2a4;
+    --tinta-escura: #1c1814;
+    --dourado: #c2a673;
+    --aba-inativa: #9a825c;
+    --borda-linha: rgba(255, 255, 255, 0.12);
+
+    --font-titulo: 'Oswald', sans-serif;
+    --font-mono: 'Courier Prime', monospace;
+    --font-serif: 'Playfair Display', serif;
+    --font-mao: 'Caveat', cursive;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--bg-escuro);
+    background-image: radial-gradient(circle at 60% 45%, #231c17 0%, var(--bg-escuro) 62%, #090705 100%);
+    color: #e6e0cc;
+    font-family: var(--font-mono);
+    overflow-x: hidden;
+}
+
+
+/* ==========================================================================
+   2. BARRA SUPERIOR
+   ========================================================================== */
+.jogo {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.barra_topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background-color: #0d0a08;
+    border-bottom: 1px solid var(--borda-linha);
+    gap: 16px;
+}
+
+.topo_esq {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nivel_bloco {
+    display: flex;
+    flex-direction: column;
+}
+
+.nivel_tag {
+    font-size: 9px;
+    letter-spacing: 0.16em;
+    color: #8f8676;
+    margin-bottom: 2px;
+}
+
+.nivel_titulo {
+    font-family: var(--font-titulo);
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    color: #b7ae9c;
+}
+
+.desafio_tag {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: #7c7466;
+}
+
+.topo_dir {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.pont_label {
+    font-size: 9px;
+    letter-spacing: 0.16em;
+    color: #8f8676;
+}
+
+.pont_valor {
+    font-family: var(--font-titulo);
+    font-size: 22px;
+    color: var(--dourado);
+    letter-spacing: 0.06em;
+}
+
+.barra_prog {
+    width: 118px;
+    height: 5px;
+    background-color: rgba(255, 255, 255, 0.12);
+    overflow: hidden;
+}
+
+.barra_fill {
+    display: block;
+    width: 92%;
+    height: 100%;
+    background-color: #a98e5e;
+}
+
+.tempo_valor {
+    font-size: 12px;
+    color: #9e9585;
+}
+
+.btn_registo {
+    padding: 8px 16px;
+    background-color: var(--bege-btn);
+    color: var(--tinta-escura);
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.btn_registo:hover {
+    background-color: #e4cf9f;
+    transform: translateY(-1px);
+}
+
+
+.furo_btn {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #201a13;
+}
+
+
+/* ==========================================================================
+   3. CORPO E COLUNA ESQUERDA (FONTES E FEED)
+   ========================================================================== */
+.corpo {
+    display: flex;
+    flex: 1;
+}
+
+.painel_esq {
+    width: 245px;
+    flex-shrink: 0;
+    padding: 18px 16px;
+    background-color: var(--bg-painel);
+    border-right: 1px solid var(--borda-linha);
+}
+
+.sec_fontes {
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--borda-linha);
+}
+
+.sec_titulo {
+    margin-bottom: 12px;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    color: #9b9282;
+}
+
+.fonte_item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.fonte_link {
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background-color 0.15s ease;
+}
+
+.fonte_link:hover,
+.fonte_ativa {
+    background-color: rgba(194, 166, 115, 0.09);
+}
+
+.fonte_info {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.fonte_nome {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #dfd7c2;
+}
+
+.fonte_id {
+    font-size: 9px;
+    color: #7e7668;
+}
+
+.fonte_estado {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 10px;
+    color: #8f8676;
+}
+
+/* Avatares minimalistas */
+.avatar {
+    position: relative;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    background-color: #9b8259;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.avatar::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -4px;
+    transform: translateX(-50%);
+    width: 18px;
+    height: 11px;
+    border-radius: 50% 50% 0 0;
+    background-color: #362d23;
+}
+
+.avatar_sm {
+    width: 26px;
+    height: 26px;
+}
+
+.avatar_tab {
+    width: 28px;
+    height: 28px;
+}
+
+.avatar_chat {
+    width: 34px;
+    height: 34px;
+}
+
+.olhos {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 3px;
+    background: radial-gradient(circle at 2px 1.5px, #1c1814 1.5px, transparent 1.7px),
+                radial-gradient(circle at 12px 1.5px, #1c1814 1.5px, transparent 1.7px);
+}
+
+.avatar_coroa::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 16px;
+    height: 5px;
+    background-color: #1c1814;
+    clip-path: polygon(0 100%, 0 30%, 35% 65%, 50% 0, 65% 65%, 100% 30%, 100% 100%);
+}
+
+.avatar_helena::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 18px;
+    height: 22px;
+    border-radius: 50% 50% 0 0;
+    border: 3px solid #2b231b;
+    border-bottom: none;
+}
+
+.avatar_ines::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 18px;
+    height: 11px;
+    border-radius: 50% 50% 0 0;
+    background-color: #2b231b;
+}
+
+/* Feed lateral */
+.sec_feed {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.msg_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.msg_corpo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.msg_meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.msg_autor {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #d8c08e;
+}
+
+.msg_id {
+    font-size: 9px;
+    color: #7c7466;
+}
+
+.msg_texto {
+    font-family: var(--font-serif);
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: #cfc7b5;
+}
+
+.msg_acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 3px;
+}
+
+.btn_acao {
+    padding: 4px 8px;
+    background-color: transparent;
+    border: 1px solid rgba(216, 192, 142, 0.25);
+    color: #b7ae9c;
+    font-family: var(--font-mono);
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+}
+
+.btn_acao:hover {
+    border-color: var(--dourado);
+    color: #efe9d8;
+}
+
+
+/* ==========================================================================
+   4. ÁREA CENTRAL — JANELA DE CONVERSA
+   ========================================================================== */
+.area_central {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 48px;
+}
+
+.janela_wrap {
+    width: 100%;
+    max-width: 790px;
+}
+
+.janela_tag {
+    margin-bottom: 10px;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    color: var(--dourado);
+}
+
+/* Abas superiores */
+.abas_chat {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    margin-left: 8px;
+}
+
+.aba_chat {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px 8px 10px;
+    background-color: var(--aba-inativa);
+    color: #2b2217;
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    border-radius: 4px 4px 0 0;
+    transition: background-color 0.15s ease;
+}
+
+.aba_chat:hover {
+    background-color: #b39a70;
+}
+
+.aba_ativa {
+    background-color: var(--papel-claro);
+    color: var(--tinta-escura);
+    padding-top: 12px;
+    padding-bottom: 10px;
+}
+
+/* Ficha pautada */
+.ficha_chat {
+    position: relative;
+    padding: 26px 26px 20px 26px;
+    background: radial-gradient(circle at 30% 20%, var(--papel-claro) 0%, var(--papel-escuro) 100%);
+    color: var(--tinta-escura);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.78);
+}
+
+.fita_chat {
+    position: absolute;
+    top: -11px;
+    right: 68px;
+    width: 78px;
+    height: 22px;
+    background-color: rgba(178, 148, 96, 0.62);
+    transform: rotate(-3deg);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+/* Área das mensagens (papel pautado) */
+.lista_msgs {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 350px;
+    padding: 20px 18px 26px 18px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(28, 24, 20, 0.12);
+    background-image: repeating-linear-gradient(
+        to bottom,
+        transparent,
+        transparent 25px,
+        rgba(75, 65, 52, 0.14) 26px
+    );
+}
+
+.chat_linha {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.linha_dir {
+    justify-content: flex-end;
+}
+
+.chat_conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.chat_meta {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #5d5243;
+}
+
+.chat_id {
+    font-weight: 400;
+    color: #827664;
+}
+
+.chat_texto {
+    font-family: var(--font-serif);
+    font-size: 14.5px;
+    line-height: 1.4;
+    color: var(--tinta-escura);
+}
+
+/* Balões "TU" */
+.chat_tu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.chat_meta_tu {
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    color: #7c7160;
+}
+
+.balao_tu {
+    padding: 10px 18px;
+    background-color: #2f2821;
+    color: #ebe3cf;
+    font-family: var(--font-serif);
+    font-size: 13.5px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+}
+
+/* Barra de envio */
+.barra_envio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.input_msg {
+    flex: 1;
+    height: 44px;
+    padding: 0 14px;
+    background-color: #ece6d5;
+    border: 1px solid rgba(28, 24, 20, 0.22);
+    font-family: var(--font-serif);
+    font-size: 13.5px;
+    color: var(--tinta-escura);
+    outline: none;
+}
+
+.input_msg::placeholder {
+    color: #8c8271;
+}
+
+.input_msg:focus {
+    border-color: #2f2821;
+    background-color: #f4efe2;
+}
+
+.btn_enviar {
+    height: 44px;
+    padding: 0 24px;
+    background-color: #2c251f;
+    border: none;
+    color: #ebe3cf;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.btn_enviar:hover {
+    background-color: #171310;
+}
+
+.btn_voltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 18px;
+    background-color: transparent;
+    border: 1px solid rgba(28, 24, 20, 0.35);
+    color: var(--tinta-escura);
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    white-space: nowrap;
+    transition: background-color 0.15s ease;
+}
+
+.btn_voltar:hover {
+    background-color: rgba(28, 24, 20, 0.08);
+}
+
+/* Rodapé da ficha */
+.rodape_chat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.aviso_tempo {
+    font-size: 10.5px;
+    color: #5d5243;
+}
+
+.nota_cuidado {
+    font-family: var(--font-mao);
+    font-size: 20px;
+    color: #4f4437;
+    transform: rotate(-2deg);
+    white-space: nowrap;
+}
